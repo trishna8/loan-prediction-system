@@ -1,8 +1,0 @@
-fastapi
-uvicorn[standard]
-pandas
-numpy
-scikit-learn
-imbalanced-learn
-joblib
-pydantic
